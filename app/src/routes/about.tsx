@@ -58,6 +58,7 @@ function AboutPage() {
           <Link
             to="/blog"
             trackaton-on-click="about-blog"
+            data-umami-event="about-blog"
             className="inline-flex items-center rounded-md bg-emerald-400 px-4 py-2 font-mono text-xs uppercase tracking-widest text-black hover:bg-emerald-300 transition-colors"
           >
             Blogg

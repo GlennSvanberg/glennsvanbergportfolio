@@ -100,6 +100,7 @@ function RootComponent() {
             <Link
               to="/"
               trackaton-on-click="nav-home"
+              data-umami-event="nav-home"
               className="font-mono uppercase tracking-widest text-sm hover:text-emerald-400 transition-colors"
             >
               Glenn Svanberg
@@ -108,6 +109,7 @@ function RootComponent() {
               <Link
                 to="/about"
                 trackaton-on-click="nav-about"
+                data-umami-event="nav-about"
                 className="font-mono uppercase tracking-widest text-sm text-muted hover:text-emerald-400 transition-colors"
               >
                 Om
@@ -115,6 +117,7 @@ function RootComponent() {
               <Link
                 to="/blog"
                 trackaton-on-click="nav-blog"
+                data-umami-event="nav-blog"
                 className="font-mono uppercase tracking-widest text-sm text-muted hover:text-emerald-400 transition-colors"
               >
                 Blog
@@ -139,6 +142,7 @@ function RootComponent() {
                   <Link
                     to="/about"
                     trackaton-on-click="footer-about"
+                    data-umami-event="footer-about"
                     className="font-mono uppercase tracking-widest text-xs text-muted hover:text-emerald-400 transition-colors"
                   >
                     Om
@@ -146,6 +150,7 @@ function RootComponent() {
                   <Link
                     to="/blog"
                     trackaton-on-click="footer-blog"
+                    data-umami-event="footer-blog"
                     className="font-mono uppercase tracking-widest text-xs text-muted hover:text-emerald-400 transition-colors"
                   >
                     Blogg
@@ -216,6 +221,11 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           data-website-id="jd72ctkphffch0p4g19c0jcehh827hjz"
           data-endpoint="https://resolute-orca-949.convex.site/api/e"
           async
+        />
+        <script
+          defer
+          src="https://umami.glennsvanberg.se/script.js"
+          data-website-id="06778fb4-8016-450e-8468-c756d0e38128"
         />
         <HeadContent />
         <script
