@@ -83,6 +83,7 @@ function Home() {
             <Link
               to="/about"
               trackaton-on-click="hero-about"
+              data-umami-event="hero-about"
               className="inline-flex items-center rounded-md bg-emerald-400 px-4 py-2 font-mono text-xs uppercase tracking-widest text-black hover:bg-emerald-300 transition-colors"
             >
               Om mig
@@ -90,6 +91,7 @@ function Home() {
             <Link
               to="/blog"
               trackaton-on-click="hero-blog"
+              data-umami-event="hero-blog"
               className="inline-flex items-center rounded-md border border-primary/30 px-4 py-2 font-mono text-xs uppercase tracking-widest text-muted hover:border-emerald-400 hover:text-emerald-400 transition-colors"
             >
               Blogg

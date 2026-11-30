@@ -114,6 +114,7 @@ export const BlogPostSection = ({ post }: { post: Doc<"posts"> }) => {
               <button
                 onClick={() => setIsExpanded(!isExpanded)}
                 trackaton-on-click="toggle-blog-preview"
+                data-umami-event="toggle-blog-preview"
                 className="inline-flex items-center gap-3 text-primary font-mono font-bold text-lg uppercase tracking-widest hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.8)] transition-all duration-300 group w-max"
               >
                 {isExpanded ? (
@@ -133,6 +134,7 @@ export const BlogPostSection = ({ post }: { post: Doc<"posts"> }) => {
                 to="/blog/$slug"
                 params={{ slug: post.slug }}
                 trackaton-on-click="open-blog-post"
+                data-umami-event="open-blog-post"
                 className="inline-flex items-center gap-2 text-muted/60 hover:text-emerald-400 font-mono text-sm uppercase tracking-widest transition-colors duration-300 group"
               >
                 Gå till inlägg
@@ -143,6 +145,7 @@ export const BlogPostSection = ({ post }: { post: Doc<"posts"> }) => {
                 type="button"
                 onClick={copyLink}
                 trackaton-on-click="copy-blog-link"
+                data-umami-event="copy-blog-link"
                 className="inline-flex items-center justify-center w-9 h-9 rounded-full border border-primary/10 hover:border-emerald-400/50 text-muted/60 hover:text-emerald-400 transition-colors duration-300"
                 title="Kopiera länk"
               >

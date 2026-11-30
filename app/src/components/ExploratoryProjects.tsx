@@ -20,6 +20,7 @@ const ProjectPromo = ({ project }: { project: Project }) => {
         target="_blank"
         rel="noopener noreferrer"
         trackaton-on-click="project-promo"
+        data-umami-event="project-promo"
         className="inline-flex items-center gap-1 font-mono text-sm uppercase tracking-widest text-emerald-400 hover:text-emerald-300 underline underline-offset-4 decoration-emerald-400/40 hover:decoration-emerald-300 transition-colors"
       >
         {project.promo.linkLabel}
@@ -157,6 +158,7 @@ const DiagonalSection = ({ project, sectionId }: { project: Project; sectionId: 
               target="_blank"
               rel="noopener noreferrer"
               trackaton-on-click="primary-cta"
+              data-umami-event="primary-cta"
               className="inline-flex items-center gap-3 text-primary font-mono font-bold text-lg uppercase tracking-widest mt-4 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.8)] transition-all duration-300 group w-max"
             >
               Utforska projekt
@@ -241,6 +243,7 @@ const CenterParallaxSection = ({ project, sectionId }: { project: Project; secti
             target="_blank"
             rel="noopener noreferrer"
             trackaton-on-click="primary-cta"
+            data-umami-event="primary-cta"
             className="relative overflow-hidden px-10 py-4 border border-primary text-primary font-mono text-sm uppercase tracking-widest group z-10 hover:border-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.8)] transition-all duration-300"
           >
             <span className="relative z-10 group-hover:text-black transition-colors duration-300 font-bold">Utforska projekt</span>
@@ -300,6 +303,7 @@ const StickySidebarSection = ({ project, sectionId }: { project: Project; sectio
                 target="_blank"
                 rel="noopener noreferrer"
                 trackaton-on-click="primary-cta"
+                data-umami-event="primary-cta"
                 className="text-emerald-400 hover:text-emerald-300 drop-shadow-[0_0_8px_rgba(52,211,153,0.4)] hover:drop-shadow-[0_0_12px_rgba(52,211,153,0.8)] flex items-center gap-4 text-lg font-mono font-bold transition-all duration-300 w-max group mt-8"
               >
                 <div className="w-12 h-12 rounded-full border-2 border-emerald-400/80 flex items-center justify-center group-hover:bg-emerald-400 group-hover:border-emerald-400 group-hover:text-black transition-all duration-300">
