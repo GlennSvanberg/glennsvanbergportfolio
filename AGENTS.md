@@ -15,6 +15,10 @@
   - Preview image/visual
 - Pages: `/` (portfolio), `/about`, `/blog`, `/blog/<slug>`, `/admin` (token-gated studio; leave it in place)
 
+## Analytics
+
+Production loads self-hosted Umami from `https://umami.glennsvanberg.se/script.js` (website id in `app/src/routes/__root.tsx`). Use `data-umami-event` on links and buttons for named click events.
+
 ## Development Workflow
 - Run commands from `app/`.
 - Local dev: `npm run dev` (runs `npx convex dev` plus Vite). Do not start a second dev server if one is already running.
