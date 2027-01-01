@@ -91,7 +91,7 @@ export const projects: Array<Project> = [
     name: "Trackaton",
     tags: ["Data"],
     description: "Min egenutvecklade motor för trafikspårning. Byggd för att förstå dataflöden och integritet på djupet, bortom standardverktygen.",
-    url: "https://trackaton.com",
+    url: "https://trackaton.glennsvanberg.se",
     imageUrlDesktop: "/trackaton-desktop.png",
     imageUrlMobile: "/trackaton-mobile.png",
     colSpan: 1,

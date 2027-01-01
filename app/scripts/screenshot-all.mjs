@@ -14,7 +14,7 @@ const PROJECTS = [
   ["https://allaheterglenn.se", "allaheterglenn"],
   ["https://qrbutik.se", "qrbutik"],
   ["https://boardio.io", "boardio"],
-  ["https://trackaton.com", "trackaton"],
+  ["https://trackaton.glennsvanberg.se", "trackaton"],
   ["https://photo.glennsvanberg.se", "photo"],
   ["https://målasidor.se", "malasidor"],
   ["https://grzaniec.se", "grzaniec"],

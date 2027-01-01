@@ -10,7 +10,7 @@ boardio.io
 Canvas, Print-on-demand
 Plattform för att designa och beställa skräddarsydda brädspel. Ett komplext projekt som kombinerar e-handel med avancerade designverktyg i webbläsaren.
 
-trackaton.com
+trackaton.glennsvanberg.se
 Analytics, Big Data
 Min egenutvecklade motor för trafikspårning. Byggd för att förstå dataflöden och integritet på djupet, bortom standardverktygen.
 
