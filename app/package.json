@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "npx convex dev --once && concurrently -r npm:dev:web npm:dev:convex",
-    "dev:web": "vite dev",
+    "dev:web": "vite dev --host localhost",
+    "dev:lan": "vite dev --host",
     "dev:ts": "tsc -b -w",
     "dev:convex": "npx convex dev",
     "build": "vite build && tsc --noEmit",
@@ -48,7 +49,11 @@
     "prettier": "^3.8.1",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3",
-    "vite": "^8.3.4",
+    "vite": "~8.3.8",
     "vite-tsconfig-paths": "^6.0.5"
+  },
+  "overrides": {
+    "js-yaml": "4.3.3",
+    "ws": "8.23.4"
   }
 }
